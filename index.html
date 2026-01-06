@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sister Dittrich</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="sticky-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Sister Dittrich</a>
+            <ul class="nav-links">
+                <li><a href="#about">Sobre Mim</a></li>
+                <li><a href="#" onclick="openModal('missionModal')">O que é a Missão?</a></li>
+                <li><a href="#guess">Palpite</a></li>
+                <li><a href="#donate">Doação</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-content animated-fade-up">
+            <div class="profile-frame">
+                <img src="./assets/image2.jpg" alt="Sister Dittrich" class="profile-pic">
+            </div>
+            <h1>Sister Dittrich</h1>
+            <p class="subtitle">Preparando-me para uma missão de tempo integral</p>
+            <p class="church-name">A Igreja de Jesus Cristo dos Santos dos Últimos Dias</p>
+
+            <div class="mystery-box">
+                <p>O chamado é divino, o local é uma surpresa.</p>
+                <p class="highlight">Pode ser em qualquer lugar do mundo!</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-card flex-row">
+                <div class="about-text">
+                    <h2>Sobre Mim</h2>
+                    <p>Oii! Eu sou a Jade e logo serei a Sister Dittrich, estou realizando um grande sonho me preparando
+                        para servir uma missão e ser uma representante de Jesus Cristo durante os próximos 18 meses. E
+                        acredito que esse tempo é transformador e me ajudará a ser uma pessoa melhor.</p>
+
+                    <p class="signature">Sua oração e apoio significam o mundo para mim nesta jornada.</p>
+                </div>
+                <div class="about-img-container">
+                    <img src="./assets/image.jpg" alt="Sobre Sister Dittrich" class="rounded-shadow-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section info-section">
+        <div class="container">
+            <div class="section-card mission-split-card animated-fade-up">
+
+                <div class="mission-image-side">
+                    <img src="./assets/missao-ilustracao.jpg" alt="Ilustração de missionária olhando o campo">
+                </div>
+
+                <div class="mission-content-side">
+                    <h2>Você sabe o que é uma Missão?</h2>
+                    <p>Muitos se perguntam por que decidi dedicar 18 meses da minha vida a isso.</p>
+
+                    <button class="icon-btn" onclick="openModal('missionModal')">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Descubra o Propósito</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="guess" class="section guess-section">
+        <div class="container">
+
+            <div class="guess-highlight-card animated-fade-up">
+
+                <div class="guess-content">
+                    <span class="guess-tag">Faça sua aposta</span>
+                    <h2><i class="fas fa-map-pin"></i> Para onde vou?</h2>
+                    <p>O mundo é gigante, mas o chamado é específico.<br>Você tem algum palpite de onde servirei?</p>
+
+                    <button class="icon-btn white-btn" onclick="openModal('guessModal')">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Enviar meu Palpite</span>
+                    </button>
+                </div>
+
+                <div class="guess-visual">
+                    <i class="fas fa-earth-americas"></i>
+                </div>
+
+            </div>
+
+            <div class="section-card reveal-card animated-fade-up" style="margin-top: 30px;">
+
+                <div id="mystery-state" class="mystery-content">
+                    <div class="mystery-icon-pulse">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>A Grande Revelação</h3>
+                    <p>Assim que o envelope for aberto, o local da minha missão aparecerá aqui.</p>
+                    <div class="status-badge-container">
+                        <span class="status-badge">
+                            <i class="fas fa-hourglass-half"></i> Aguardando Designação...
+                        </span>
+                    </div>
+                </div>
+
+                <div id="map-state" class="map-container" style="display: none;">
+                    <h3>Fui chamada para servir em:</h3>
+                    <h2 id="mission-name" class="mission-title">MISSÃO BRASIL SÃO PAULO SUL</h2>
+
+                    <div class="map-frame">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119062.23653004861!2d-47.89258067316977!3d-21.164537159285306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b9bf1d68acc21d%3A0x37b8ee0abedeea39!2sRibeir%C3%A3o%20Preto%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1767664453282!5m2!1spt-BR!2sbr"
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="section donate-section">
+        <div class="container">
+            <div class="split-layout reverse-mobile">
+
+                <div class="section-card gradient-border">
+                    <h2>Ajude no meu Enxoval</h2>
+                    <p>Preparar as malas para servir ao Senhor é um passo importante e desafiador.</p>
+                    <p>Sua contribuição, de qualquer valor, é um gesto de amor que levarei comigo em cada passo.</p>
+
+                    <button class="icon-btn highlight-btn" onclick="openModal('donateModal')">
+                        <i class="fas fa-piggy-bank"></i>
+                        <span>Fazer uma Doação</span>
+                    </button>
+                </div>
+
+                <div class="side-image-card">
+                    <img src="./assets/image3.jpg" alt="Templo ou Capela">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Feito com fé e amor para a Sister Dittrich &copy; 2026</p>
+        <div class="social-links-placeholder">
+        </div>
+    </footer>
+
+    <div id="guessModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('guessModal')">&times;</span>
+            <h3>Meu Palpite</h3>
+            <form id="guessForm" action="https://formspree.io/f/mdakrnor" method="POST">
+                <input type="text" name="nome" placeholder="Seu Nome" required>
+                <input type="text" name="palpite" placeholder="Qual país ou estado eu serei enviada?" required>
+                <textarea name="mensagem" placeholder="Deixe uma mensagem de apoio..." rows="3"></textarea>
+                <button type="submit" class="modal-submit-btn">Enviar Palpite</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="donateModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('donateModal')">&times;</span>
+
+            <div id="donate-step-pix">
+                <h3>Doação do Coração</h3>
+                <p>Escaneie o QR Code ou copie a chave abaixo:</p>
+
+                <div class="pix-area">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=00020101021126580014br.gov.bcb.pix0136e2b61b7c-b3ec-4f3f-ac94-5b1f44bf8bb25204000053039865802BR5921JADE DITTRICH ANDRADE6009SAO PAULO62070503***6304226D"
+                        alt="QR Code Pix" class="pix-img">
+
+                    <p class="pix-instructions">Pix Copia e Cola:</p>
+
+                    <div class="copy-box">
+                        <input type="text" id="pix-code"
+                            value="00020101021126580014br.gov.bcb.pix0136e2b61b7c-b3ec-4f3f-ac94-5b1f44bf8bb25204000053039865802BR5921JADE DITTRICH ANDRADE6009SAO PAULO62070503***6304226D"
+                            readonly>
+                        <button onclick="copyPix()" class="copy-btn">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                    <span id="copy-feedback"
+                        style="display:none; color: green; font-size: 0.8rem; margin-top: 5px;">Copiado com
+                        sucesso!</span>
+                </div>
+
+                <button class="modal-submit-btn" onclick="showDonateMessage()" style="margin-top: 15px;">
+                    <i class="fas fa-heart"></i> Já fiz o PIX! Enviar mensagem
+                </button>
+            </div>
+
+            <div id="donate-step-message" style="display: none;">
+                <h3>Obrigada pelo apoio!</h3>
+                <p>Deixe um recadinho para eu ler durante a missão:</p>
+
+                <form id="donateForm" action="https://formspree.io/f/mdakrnor" method="POST">
+                    <input type="hidden" name="_subject" value="Nova Doação de Enxoval!">
+
+                    <input type="text" name="nome" placeholder="Seu Nome" required>
+                    <textarea name="mensagem" placeholder="Sua mensagem de carinho..." rows="4" required></textarea>
+
+                    <button type="submit" class="modal-submit-btn">Enviar Recado</button>
+                    <button type="button" class="modal-submit-btn outline" onclick="backToPix()"
+                        style="margin-top: 10px;">Voltar</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <div id="missionModal" class="modal">
+        <div class="modal-content video-modal"> <span class="close" onclick="closeModal('missionModal')">&times;</span>
+
+            <h3>O que é uma Missão de Tempo Integral?</h3>
+
+            <div class="text-content">
+                <p><strong>"Período de serviço voluntário, que geralmente dura de seis a vinte e quatro meses, no qual
+                        os membros da Igreja devotam sua vida em meio-período ou em tempo integral para fazer
+                        proselitismo, prestar serviço humanitário ou outro serviço."</strong></p>
+                <p>Durante esse tempo, deixamos para trás estudos, trabalho e namoro para nos dedicarmos totalmente a
+                    servir ao próximo e compartilhar a mensagem de Jesus Cristo.</p>
+            </div>
+
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/6CZqMgCek8M" title="Vídeo sobre a Missão" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <button class="modal-submit-btn" onclick="closeModal('missionModal')">Entendi, que legal!</button>
+        </div>
+    </div>
+
+    <div id="custom-toast" class="toast">
+        <div class="toast-content">
+            <i id="toast-icon" class="fas fa-check-circle"></i>
+            <div class="toast-message">
+                <span id="toast-title">Sucesso!</span>
+                <span id="toast-text">Mensagem enviada.</span>
+            </div>
+        </div>
+        <div class="toast-progress"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
