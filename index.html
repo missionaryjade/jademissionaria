@@ -170,10 +170,14 @@
         <div class="modal-content">
             <span class="close" onclick="closeModal('guessModal')">&times;</span>
             <h3>Meu Palpite</h3>
-            <form id="guessForm" action="https://formspree.io/f/mdakrnor" method="POST">
+            <form id="guessForm" action="https://formsubmit.co/ajax/lilyxlnt@gmail.com" method="POST">
+
+                <input type="hidden" name="_subject" value="Novo Palpite de Missão!">
+                <input type="hidden" name="_template" value="table"> <input type="hidden" name="_captcha" value="false">
                 <input type="text" name="nome" placeholder="Seu Nome" required>
                 <input type="text" name="palpite" placeholder="Qual país ou estado eu serei enviada?" required>
                 <textarea name="mensagem" placeholder="Deixe uma mensagem de apoio..." rows="3"></textarea>
+
                 <button type="submit" class="modal-submit-btn">Enviar Palpite</button>
             </form>
         </div>
