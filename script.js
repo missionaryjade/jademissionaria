@@ -84,7 +84,7 @@ function showToast(title, message, type) {
     }, 5000);
 }
 
-const missionRevealed = false;
+const missionRevealed = true;
 
 document.addEventListener("DOMContentLoaded", function() {
     const mysteryState = document.getElementById("mystery-state");
